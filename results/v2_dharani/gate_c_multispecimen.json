@@ -1,0 +1,27 @@
+{
+  "design": "fair: age-matched, leave-one-specimen-out",
+  "specimens": {
+    "FB62": [
+      21,
+      21
+    ],
+    "FB34": [
+      22,
+      22
+    ],
+    "FB85": [
+      24,
+      22
+    ]
+  },
+  "n_units": 324,
+  "n_common_roi": 108,
+  "gate_b_within_fraction": 0.828279435634613,
+  "gate_c_model_R": 0.6566343155014482,
+  "gate_c_baseline_R": 0.6527371012489127,
+  "gate_c_increment": 0.0038972142525355302,
+  "gate_c_verdict": "NULL (MRI ~ anatomical baseline; increment ~0, not significant vs null)",
+  "moran_null_mean": 0.642319071722008,
+  "p_vs_null": 0.064,
+  "CAVEAT": "Cross-individual (no paired MRI), affine-only reg, few specimens. If still negative, this is the honest boundary; the true fix is DHARANI's unreleased paired MRI."
+}

@@ -1,0 +1,40 @@
+{
+  "design": "age-matched LOSO, 3 specimens; X=PCW-averaged radiomics (FB34&FB85 share 22pcw map)",
+  "n_specimens": 3,
+  "n_common_roi": 108,
+  "n_units": 324,
+  "target_zscored_per_feature": true,
+  "gate_c_model_R": 0.033400565584289034,
+  "gate_c_baseline_R": 0.10628210402314406,
+  "gate_c_increment": -0.07288153843885503,
+  "increment_boot95CI": [
+    -0.19070994313046724,
+    0.06063520900939523
+  ],
+  "increment_SE": 0.06402054922529163,
+  "spectral_null_mean": -0.0002963904854161377,
+  "spectral_null_std": 0.06490636698970649,
+  "spectral_p": 0.336,
+  "n_perm": 1000,
+  "per_feature_R": {
+    "mean": {
+      "model_R": -0.11276334438537099,
+      "base_R": -0.15879995333147942
+    },
+    "sd": {
+      "model_R": 0.12163240704207287,
+      "base_R": 0.19354947850578236
+    },
+    "laminar_slope": {
+      "model_R": 0.11754516622225601,
+      "base_R": 0.20412633424824314
+    },
+    "P90-P10": {
+      "model_R": 0.10823902538086737,
+      "base_R": 0.17755356451822732
+    }
+  },
+  "power_N_specimens_for_delta0.05_80pct": 38.55991784299995,
+  "target_collapse_identifiability_loss": 0.8695652173913043,
+  "verdict": "NULL (model ~ baseline ~ spatial null; increment CI spans 0)"
+}

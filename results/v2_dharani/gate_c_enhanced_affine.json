@@ -1,0 +1,46 @@
+[
+  {
+    "features": "permod",
+    "Xdim": 30,
+    "model": "ridge",
+    "n_roi": 108,
+    "model_R": 0.5959467017678194,
+    "baseline_R": 0.6527371012489127,
+    "increment": -0.05679039948109332,
+    "p_null": 0.076,
+    "verdict": "FAIL"
+  },
+  {
+    "features": "permod",
+    "Xdim": 30,
+    "model": "rf",
+    "n_roi": 108,
+    "model_R": 0.6341407982370679,
+    "baseline_R": 0.6527371012489127,
+    "increment": -0.018596303011844784,
+    "p_null": 0.044,
+    "verdict": "NULL"
+  },
+  {
+    "features": "embed",
+    "Xdim": 128,
+    "model": "ridge",
+    "n_roi": 108,
+    "model_R": 0.6255796120056788,
+    "baseline_R": 0.6527371012489127,
+    "increment": -0.027157489243233912,
+    "p_null": 0.072,
+    "verdict": "FAIL"
+  },
+  {
+    "features": "embed",
+    "Xdim": 128,
+    "model": "rf",
+    "n_roi": 108,
+    "model_R": 0.6288399368761691,
+    "baseline_R": 0.6527371012489127,
+    "increment": -0.023897164372743585,
+    "p_null": 0.044,
+    "verdict": "FAIL"
+  }
+]

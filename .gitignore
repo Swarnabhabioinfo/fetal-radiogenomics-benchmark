@@ -1,0 +1,11 @@
+# Never commit heavy/raw data — point to public sources instead
+data/raw/
+data/neuroimaging/
+*.nii
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.DS_Store
+# keep: data/derived/analysis_tables/*.csv, atlas/*.nii.gz, models/*.pth, results/**/*.json

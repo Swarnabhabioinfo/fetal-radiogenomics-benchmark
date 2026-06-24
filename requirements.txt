@@ -1,0 +1,7 @@
+torch>=2.0
+numpy
+pandas
+nibabel
+scikit-learn
+matplotlib
+gradio>=4.0

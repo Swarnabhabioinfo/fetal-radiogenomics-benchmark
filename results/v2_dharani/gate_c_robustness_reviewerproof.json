@@ -1,0 +1,38 @@
+[
+  {
+    "features": "permod",
+    "Xdim": 30,
+    "model": "ridge",
+    "model_R": 0.08009291530583894,
+    "baseline_R": 0.10628210402314406,
+    "increment": -0.02618918871730512,
+    "spectral_p": 0.079
+  },
+  {
+    "features": "permod",
+    "Xdim": 30,
+    "model": "rf",
+    "model_R": 0.07552348965437096,
+    "baseline_R": 0.10628210402314406,
+    "increment": -0.0307586143687731,
+    "spectral_p": 0.084
+  },
+  {
+    "features": "embed",
+    "Xdim": 128,
+    "model": "ridge",
+    "model_R": 0.038664180542653935,
+    "baseline_R": 0.10628210402314406,
+    "increment": -0.06761792348049012,
+    "spectral_p": 0.333
+  },
+  {
+    "features": "embed",
+    "Xdim": 128,
+    "model": "rf",
+    "model_R": 0.06357135583343858,
+    "baseline_R": 0.10628210402314406,
+    "increment": -0.04271074818970548,
+    "spectral_p": 0.187
+  }
+]
