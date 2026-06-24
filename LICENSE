@@ -1,13 +1,6 @@
-This license applies to the SOURCE CODE and the authors' own outputs in this repository
-(all *.py files, result JSON/CSV files the authors computed, model checkpoints, and figures).
-Bundled reference-DERIVED data (atlas labels, radiomics, and the molecular targets embedded in
-demo_assets.npz) remain under their original licenses — see "Licensing and attribution" in README.md.
-
-------------------------------------------------------------------------------
-
 MIT License
 
-Copyright (c) 2026 Swarnabha Swami
+Copyright (c) 2026 Swarnabha Chowdhury
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
